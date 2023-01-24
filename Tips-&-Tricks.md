@@ -1,1 +1,11 @@
-Welcome to the SpoonAntiWarping wiki!
+By setting the width of the handle to 0 it is possible to create only pads that can be combined with a border to reinforce the adhesion for example.
+
+![Width set to zero](https://github.com/5axes/SpoonAntiWarping/blob/main/images/Width_0.png)
+
+Setting the width to zero should not create any problems in cura which will not see the attachment when cutting.
+
+![Width set to zero render](https://github.com/5axes/SpoonAntiWarping/blob/main/images/Width_0_render.png)
+
+You can also set a value slightly larger than the minimum line width. In this case the creation of the border will be slightly different with a line separation.
+
+![Width set to 0.1 mm](https://github.com/5axes/SpoonAntiWarping/blob/main/images/Width_0-1.png)
