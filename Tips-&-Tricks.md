@@ -1,8 +1,8 @@
-By setting the width of the handle to 0 it is possible to create only pads that can be combined with a border to reinforce the adhesion for example.
+By setting the width of the handle to 0 it is possible to create only pads that can be combined with a border to reinforce the adhesion of the part.
 
 ![Width set to zero](https://github.com/5axes/SpoonAntiWarping/blob/main/images/Width_0.png)
 
-Setting the width to zero should not create any problems in cura which will not see the attachment when cutting.
+Setting the width to zero should not create any problems in cura which will not see the attachment when he slice the model.
 
 ![Width set to zero render](https://github.com/5axes/SpoonAntiWarping/blob/main/images/Width_0_render.png)
 
