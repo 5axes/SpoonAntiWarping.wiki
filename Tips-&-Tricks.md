@@ -9,3 +9,5 @@ Setting the width to zero should not create any problems in cura which will not 
 You can also set a value slightly larger than the minimum line width. In this case the creation of the Brim will be slightly different with a line separation.
 
 ![Width set to 0.1 mm](https://github.com/5axes/SpoonAntiWarping/blob/main/images/Width_0-1.png)
+
+In this case all the lines will be created in a contiguous manner, ensuring a better adhesion of the border.
