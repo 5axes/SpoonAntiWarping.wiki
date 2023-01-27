@@ -1,7 +1,7 @@
 # Plugin Cura Spoon Anti-Warping
 
 
-![Spoon Anti-Warping](https://github.com/5axes/SpoonAntiWarping/blob/main/images/SpoonAntiWarping.png)
+![Spoon Anti-Warping](https://github.com/5axes/SpoonAntiWarping/blob/main/images/example.png)
 
 The Spoon Anti-warping plugin is a tool designed to prevent warping of sharp edges in Cura. Warping is a common issue that occurs when a 3D printed object is cooled too quickly, causing the edges to curl or bend. The Spoon Anti-warping plugin addresses this problem by adding tabs to the design of the object.
 
