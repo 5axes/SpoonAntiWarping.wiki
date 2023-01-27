@@ -3,9 +3,13 @@
 
 ![Spoon Anti-Warping](https://github.com/5axes/SpoonAntiWarping/blob/main/images/example.png)
 
+ [Sample part Tweezers by Devstroyer on Thingiverse:](https://www.thingiverse.com/thing:4758510)
+
 The Spoon Anti-warping plugin is a tool designed to prevent warping of sharp edges in Cura. Warping is a common issue that occurs when a 3D printed object is cooled too quickly, causing the edges to curl or bend. The Spoon Anti-warping plugin addresses this problem by adding tabs to the design of the object.
 
 Tabs are small, flat extensions that are added to the edges of the object. These tabs act as anchors, holding the edges in place as the object cools and preventing them from warping. The size and number of tabs can be adjusted to suit the specific needs of the object being printed.
+
+![Spoon Anti-Warping](https://github.com/5axes/SpoonAntiWarping/blob/main/images/sample.jpg)
 
 I have already an [Tab anti-warping plugin](https://github.com/5axes/TabPlus) but it's not really compatible with the creation of support. With this plugin we can create anti-warping tab as well as support for the print.
 
@@ -17,6 +21,12 @@ The Spoon Anti-warping plugin offers two methods for adding tabs to a 3D printed
 
 
 The manual method allows users to manually select the position of the tabs on the object. This method is useful for adding tabs to specific areas that are prone to warping, such as sharp edges or thin sections. To use the manual method, the user simply clicks the position where they want to add the tabs to create them. This allows for precise control over the number and placement of tabs, which can be important in some cases.
+
+The tabs can then be easily removed without excessive post-processing time.
+
+![Remove Spoon Anti-Warping. tabs](https://github.com/5axes/SpoonAntiWarping/blob/main/images/remove.jpg)
+![Limited impact on the part](https://github.com/5axes/SpoonAntiWarping/blob/main/images/post.jpg)
+
 
 ### Manual Creation
 
