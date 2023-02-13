@@ -20,7 +20,7 @@ The Spoon Anti-warping plugin offers two methods for adding tabs to a 3D printed
 ![Plugin Cura Spoon Anti-Warping. options](https://github.com/5axes/SpoonAntiWarping/blob/main/images/options.png)
 
 
-The manual method allows users to manually select the position of the tabs on the object. This method is useful for adding tabs to specific areas that are prone to warping, such as sharp edges or thin sections. To use the manual method, the user simply clicks the position where they want to add the tabs to create them. This allows for precise control over the number and placement of tabs, which can be important in some cases.
+The manual method allows users to manually select the position of the tabs on the object. This method is useful for adding tabs to specific areas that are prone to warping, such as sharp edges or thin sections. To use the manual method, the user simply clicks the position on the part, where they want to add the tabs to create them. This allows for precise control over the number and placement of tabs.
 
 The tabs can then be easily removed without excessive post-processing time.
 
@@ -60,7 +60,7 @@ In order for the Spoon Anti-warping plugin to work correctly in the Cura slicing
 
 ![Cura Adhesion option](https://github.com/5axes/SpoonAntiWarping/blob/main/images/adhesion.png)
 
-Even if the user does not want to use the raft for the final print, it is necessary to have it enabled while using the Spoon Anti-warping plugin. The plugin uses the these border to calculate the tab orientation. Once the tabs creation is complete, you can remove this option if you don't want anay adherence option creation in the final print.
+Even if the user does not want to use an adherence feature for the final print, it is necessary to have it enabled while using the Spoon Anti-warping plugin. The plugin uses the these border to calculate the tab orientation. Once the tabs creation is complete, you can remove this option if you don't want anay adherence option creation in the final print.
 
 
 ### YouTube video
