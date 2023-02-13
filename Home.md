@@ -54,6 +54,8 @@ Introduce in release V1.0.1, it is possible to define specifically for each pad 
 
 ![Initial Layer Speed. options](https://github.com/5axes/SpoonAntiWarping/blob/main/images/Initial_Layer_Speed.png)
 
+If the value of the parameter is different from zero, the value will be applied as initial print speed for the first layer of each pad.
+
 ### Notes
 
 In order for the Spoon Anti-warping plugin to work correctly in the Cura slicing software, the adherence option must be enabled. This option creates internaly in Cura an adherence border.
