@@ -52,6 +52,7 @@ The automatic method, on the other hand, uses an algorithm to automatically gene
 
 Introduce in release V1.0.1, it is possible to define specifically for each pad a printing speed for the first layer.
 
+![Initial Layer Speed. options](https://github.com/5axes/SpoonAntiWarping/blob/main/images/Initial_Layer_Speed.png)
 
 ### Notes
 
