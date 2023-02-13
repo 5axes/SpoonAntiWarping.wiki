@@ -48,6 +48,10 @@ The tabs can then be easily removed without excessive post-processing time.
 
 The automatic method, on the other hand, uses an algorithm to automatically generate tabs in the convex_hull border of the part. This method is useful for those who want to quickly add tabs to an entire object without having to manually select each location. 
 
+### Initial Layer Speed
+
+Introduce in release V1.0.1, it is possible to define specifically for each pad a printing speed for the first layer.
+
 
 ### Notes
 
