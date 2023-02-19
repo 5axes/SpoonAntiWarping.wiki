@@ -72,7 +72,7 @@ New Option **Direct Shape**.
 
 ![Direct shape option](https://github.com/5axes/SpoonAntiWarping/blob/main/images/direct_shape.png)
 
-### YouTube video
+## YouTube video
 
 [![Spoon Anti-Warping](http://img.youtube.com/vi/K2niowptW7M/0.jpg)](https://www.youtube.com/watch?v=K2niowptW7M)
 
