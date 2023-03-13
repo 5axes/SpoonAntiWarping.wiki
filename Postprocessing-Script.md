@@ -1,5 +1,7 @@
 # Spoon Order
 
+[SpoonOrder.py](https://github.com/5axes/SpoonAntiWarping/blob/main/scripts/SpoonOrder.py)
+
 Script to force the creation of the Spoon Tabs first.
 
 ![Spoon Order Script](https://github.com/5axes/SpoonAntiWarping/blob/main/images/script.png)
